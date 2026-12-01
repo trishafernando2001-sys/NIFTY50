@@ -1,0 +1,20 @@
+{
+  "date_count": 495,
+  "first_date": "2016-01-01",
+  "last_date": "2017-12-29",
+  "development_records": 396,
+  "initial_fitting_records": 316,
+  "validation_start": "2017-04-13",
+  "test_start": "2017-08-08",
+  "usable_fit_targets": 296,
+  "usable_validation_targets": 80,
+  "usable_test_targets": 99,
+  "excluded_windows": 0,
+  "invalid_stock_rows": 0,
+  "missing_selected_OHLC_cells_before_fill": 0,
+  "selection": "Top 50 mean TOTTRDVAL in INITIAL FITTING period, >=95% valid OHLC coverage.",
+  "group_seed": 42,
+  "price_adjustment": "Raw OHLC; corporate actions and symbol changes need a separate audit.",
+  "membership": "50-stock exploratory panel; historical NIFTY membership not certified.",
+  "lookback": 20
+}

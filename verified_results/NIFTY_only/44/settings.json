@@ -1,0 +1,7 @@
+{
+  "seed": 44,
+  "selected_epochs": 26,
+  "lookback": 20,
+  "channels": 4,
+  "parameters": 681
+}

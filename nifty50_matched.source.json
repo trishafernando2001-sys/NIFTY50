@@ -1,0 +1,34 @@
+{
+  "provider": "NSE Indices",
+  "index": "NIFTY 50 price index",
+  "page": "https://www.niftyindices.com/reports/historical-data",
+  "endpoint": "https://www.niftyindices.com/BackPage/getHistoricaldatatabletoString",
+  "retrieved_utc": "2026-12-01T03:38:32.625641+00:00",
+  "stock_dates_file": "stock_dates.csv",
+  "matched_dates": 495,
+  "missing_dates": [],
+  "requests": [
+    {
+      "payload": {
+        "name": "NIFTY 50",
+        "indexName": "NIFTY 50",
+        "startDate": "01-Jan-2016",
+        "endDate": "30-Dec-2016"
+      },
+      "response_file": "source_responses/nse_20160101_20161230.json",
+      "response_sha256": "850e1e8723686ac2ddb5b4df5c60671d26a1b444be92cab19b663ae60624fa25",
+      "rows": 247
+    },
+    {
+      "payload": {
+        "name": "NIFTY 50",
+        "indexName": "NIFTY 50",
+        "startDate": "31-Dec-2016",
+        "endDate": "29-Dec-2017"
+      },
+      "response_file": "source_responses/nse_20161231_20171229.json",
+      "response_sha256": "0b4b5c4962a7a87c0d974958dc5abb5e4f2e890f9d6bdecf226c44d7d5281ec5",
+      "rows": 248
+    }
+  ]
+}

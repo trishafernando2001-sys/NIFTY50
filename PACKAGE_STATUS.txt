@@ -1,0 +1,8 @@
+FULL COMPARISON COMPLETED on the bundled data.
+Seven CNN configurations x three seeds = 21 complete model runs.
+Python syntax and six supplied pipeline checks passed.
+Measured results, plots and models are in verified_results/.
+dataset_sorted.xlsx is the original headerless sorted workbook, renamed only.
+The loader assigns its original 13 NSE column names without losing row 1.
+NIFTY target data and its existing source log are included.
+The selected companies are a liquid 50-stock panel, not certified historical index members.

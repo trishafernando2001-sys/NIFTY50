@@ -1,0 +1,8 @@
+{
+  "model_runs_completed": 21,
+  "test_dates_per_model": 99,
+  "identical_test_dates": true,
+  "metrics_independently_recomputed": true,
+  "finite_predictions": true,
+  "unit_tests_passed": 6
+}

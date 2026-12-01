@@ -1,0 +1,15 @@
+{
+  "stocks": "dataset_sorted.xlsx",
+  "index": "nifty50_matched.csv",
+  "companies": "companies_50.txt",
+  "output": "comparison_results",
+  "lookback": 20,
+  "epochs": 100,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "group_seed": 42,
+  "prepare_only": false
+}

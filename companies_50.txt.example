@@ -1,0 +1,4 @@
+# OPTIONAL: replace these comments with exactly 50 distinct dataset SYMBOL values.
+# One symbol per line. Then rename to companies_50.txt.
+# Without companies_50.txt, the script selects a 50-stock liquid panel using initial fitting data.
+
